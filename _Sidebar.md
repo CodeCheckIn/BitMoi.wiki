@@ -1,0 +1,16 @@
+- [Home](https://github.com/radic2510/Team-CodeCheckIn/wiki)
+- Team
+  - [Team Introduction](https://github.com/radic2510/Team-CodeCheckIn/wiki/Team-Introduce)
+  - [Team Rule](https://github.com/radic2510/Team-CodeCheckIn/wiki/Team-Rule)
+- Plan
+  - [Requirements](https://github.com/radic2510/Team-CodeCheckIn/wiki/Requirements)
+  - [Domain](https://github.com/radic2510/Team-CodeCheckIn/wiki/Domain)
+  - [DB schema](https://github.com/radic2510/Team-CodeCheckIn/wiki/DB-Schema)
+  - [Wireframe](https://github.com/radic2510/Team-CodeCheckIn/wiki/Wireframe)
+  - [UI Design](https://github.com/radic2510/Team-CodeCheckIn/wiki/UI-Design)
+  - [Features](https://github.com/radic2510/Team-CodeCheckIn/wiki/Features)
+  - [API Documentation](https://github.com/radic2510/Team-CodeCheckIn/wiki/API-Documentation)
+  - [Flow Chart](https://github.com/radic2510/Team-CodeCheckIn/wiki/Flow-Chart)
+- Tech
+  - [Tech References](https://github.com/radic2510/Team-CodeCheckIn/wiki/Tech-References)
+  - [Stack](https://github.com/radic2510/Team-CodeCheckIn/wiki/Stack)
