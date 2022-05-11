@@ -14,3 +14,6 @@
 - Tech
   - [Tech References](https://github.com/radic2510/Team-CodeCheckIn/wiki/Tech-References)
   - [Stack](https://github.com/radic2510/Team-CodeCheckIn/wiki/Stack)
+- Record
+  - [Conference](https://github.com/CodeCheckIn/Team-CodeCheckIn/wiki/Conference)
+  - [Retrospect](https://github.com/CodeCheckIn/Team-CodeCheckIn/wiki/Retrospect)
