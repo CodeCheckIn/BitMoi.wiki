@@ -78,7 +78,7 @@
 <summary>👨‍💻 Contribution </summary>
 
 ### Common
-- 
+- wiki 작성
 
 ### Server
 - 
