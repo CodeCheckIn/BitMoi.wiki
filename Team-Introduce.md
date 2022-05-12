@@ -72,7 +72,7 @@
 ## SoHyun
 * **Role**: Team Member
 * **Position**: BE(Back-End)
-* **Stack**: 
+* **Stack**: Spring, Kafka, Mysql
 
 <details>
 <summary>👨‍💻 Contribution </summary>
