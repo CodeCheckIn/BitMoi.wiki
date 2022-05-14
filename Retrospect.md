@@ -3,6 +3,11 @@
 ### 김재엽
 
 ### 배소현
+* 개발 진행 상황
+  *  kafka consumer 
+  *  매매 취소 주문 시 Kafka producer 에 json으로 전달 구현 
+* 개발 예정
+  *  매매 취소 주문 시 Kafka producer 에 json으로 전달 구현 
 
 ### 김경탁
 
@@ -26,7 +31,7 @@
 * 개발 진행 상황
   *  매매 api, db 수정
   *  매매 api 구현 완료
-  *  매매 매매 주문 시 Kafka producer 에 json으로 전달 구현 완료
+  *  매매 주문 시 Kafka producer 에 json으로 전달 구현 완료
 * 개발 예정
   *  주문 취소 구현 예정
 * 오늘의 한 줄
