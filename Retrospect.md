@@ -1,11 +1,7 @@
 ## 2022-05-17 (화)
 ### 김재엽
 
-### 배소현
-* 개발 진행 상황
-  *  
-* 개발 예정
-  *  
+### 배소현 
 
 ### 김경탁
 
@@ -21,9 +17,9 @@
 ### 배소현
 * 개발 진행 상황
   * 주문 거절 시 webflux 
-  * kafka consumer 
+  * 주문과 체결의 kafka consumer 
 * 개발 예정
-  * kafka consumer
+  * 주문과 체결의 kafka consumer
 
 ### 김경탁
 
@@ -41,7 +37,7 @@
   * 지갑 보유 가격에 따라 주문 진행 여부 결정하기 
 * 개발 예정
   * 주문 거절 시 webflux 
-  *  kafka consumer
+  * 주문과 체결의 kafka consumer
 
 ### 김경탁
 
