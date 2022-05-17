@@ -1,0 +1,1 @@
+![msa_architecture](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F50eeda31-d007-4fe9-bcb5-4a45dee06648%2Fmsa_architecture.png?table=block&id=d10ea702-9271-49ac-b8da-6ce6c1e691c3&spaceId=f49cbcf2-ae65-4405-b9a1-b06afbcdf1e0&width=1730&userId=9a2ff310-14d3-432a-91ce-df33b3f0e65f&cache=v2)
