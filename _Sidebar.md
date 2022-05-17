@@ -10,7 +10,6 @@
   - [UI Design](https://github.com/radic2510/Team-CodeCheckIn/wiki/UI-Design)
   - [Features](https://github.com/radic2510/Team-CodeCheckIn/wiki/Features)
   - [API Documentation](https://github.com/radic2510/Team-CodeCheckIn/wiki/API-Documentation)
-  - [Flow Chart](https://github.com/radic2510/Team-CodeCheckIn/wiki/Flow-Chart)
   - [Architecture](https://github.com/CodeCheckIn/Team-CodeCheckIn/wiki/Architecture)
 - Tech
   - [Tech References](https://github.com/radic2510/Team-CodeCheckIn/wiki/Tech-References)
