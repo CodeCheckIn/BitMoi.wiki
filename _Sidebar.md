@@ -10,6 +10,7 @@
   - [Features](https://github.com/radic2510/Team-CodeCheckIn/wiki/Features)
   - [API Documentation](https://github.com/radic2510/Team-CodeCheckIn/wiki/API-Documentation)
   - [Architecture](https://github.com/CodeCheckIn/Team-CodeCheckIn/wiki/Architecture)
+  - [CI/CD](https://github.com/CodeCheckIn/Team-CodeCheckIn/wiki/CICD)
 - Tech
   - [Tech References](https://github.com/radic2510/Team-CodeCheckIn/wiki/Tech-References)
   - [Stack](https://github.com/radic2510/Team-CodeCheckIn/wiki/Stack)
