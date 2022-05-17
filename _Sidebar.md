@@ -1,7 +1,6 @@
 - [Home](https://github.com/radic2510/Team-CodeCheckIn/wiki)
 - Team
   - [Team Introduction](https://github.com/radic2510/Team-CodeCheckIn/wiki/Team-Introduce)
-  - [Team Rule](https://github.com/radic2510/Team-CodeCheckIn/wiki/Team-Rule)
 - Plan
   - [Requirements](https://github.com/radic2510/Team-CodeCheckIn/wiki/Requirements)
   - [Domain](https://github.com/radic2510/Team-CodeCheckIn/wiki/Domain)
