@@ -3,7 +3,6 @@
   - [Team Introduction](https://github.com/radic2510/Team-CodeCheckIn/wiki/Team-Introduce)
 - Plan
   - [Requirements](https://github.com/radic2510/Team-CodeCheckIn/wiki/Requirements)
-  - [Domain](https://github.com/radic2510/Team-CodeCheckIn/wiki/Domain)
   - [DB schema](https://github.com/radic2510/Team-CodeCheckIn/wiki/DB-Schema)
   - [Wireframe](https://github.com/radic2510/Team-CodeCheckIn/wiki/Wireframe)
   - [Features](https://github.com/radic2510/Team-CodeCheckIn/wiki/Features)
