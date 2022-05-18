@@ -5,7 +5,39 @@
 <img width="786" alt="스크린샷 2022-05-18 오후 8 20 00" src="https://user-images.githubusercontent.com/55787969/169027368-7a6ba9f4-5590-4d85-a312-02b150430c73.png">
 <img width="788" alt="스크린샷 2022-05-18 오후 8 20 18" src="https://user-images.githubusercontent.com/55787969/169027374-41332b32-f68c-46fd-8d54-cf851df1ceba.png">
 
+## 아이디 중복체크
+<img width="742" alt="스크린샷 2022-05-18 오후 8 23 21" src="https://user-images.githubusercontent.com/55787969/169027765-c352b982-1f33-44d0-914f-b0ccd77ce6c4.png">
+<img width="737" alt="스크린샷 2022-05-18 오후 8 23 40" src="https://user-images.githubusercontent.com/55787969/169027775-3d84ae7a-da9b-4124-b2f7-45c9b936823a.png">
 
+
+## 로그인
+<img width="739" alt="스크린샷 2022-05-18 오후 8 26 41" src="https://user-images.githubusercontent.com/55787969/169028425-cf4201ab-2b6e-49c8-8658-90fa22057edf.png">
+
+
+## 지갑 조회
+<img width="737" alt="스크린샷 2022-05-18 오후 8 27 02" src="https://user-images.githubusercontent.com/55787969/169028430-0a4366c0-0f6a-4ace-becc-cfe41867983e.png">
+
+## 매매 주문 확인
+* 전체 주문 내역을 확인한다.
+<img width="737" alt="스크린샷 2022-05-18 오후 8 28 40" src="https://user-images.githubusercontent.com/55787969/169028714-da008d0f-110b-4cc4-915b-e81e07fad75a.png">
+<img width="737" alt="스크린샷 2022-05-18 오후 8 29 08" src="https://user-images.githubusercontent.com/55787969/169028716-eec15145-3bc5-495c-ae64-64de10fc1666.png">
+
+## 매매 주문 하기
+* 매매 주문을 한다.
+<img width="738" alt="스크린샷 2022-05-18 오후 8 30 36" src="https://user-images.githubusercontent.com/55787969/169029226-81af812e-4d56-4a64-a319-7c4ac12c8c5d.png">
+<img width="733" alt="스크린샷 2022-05-18 오후 8 32 18" src="https://user-images.githubusercontent.com/55787969/169029232-e981e802-329b-4065-b883-3e689bd60315.png">
+
+
+## 주문 취소
+* 체결되지 않은 매매 주문건을 취소한다.
+<img width="736" alt="스크린샷 2022-05-18 오후 8 33 25" src="https://user-images.githubusercontent.com/55787969/169029495-fe4a3126-d9a5-4852-bfa6-e1b4b5cb862c.png">
+<img width="735" alt="스크린샷 2022-05-18 오후 8 34 00" src="https://user-images.githubusercontent.com/55787969/169029502-74e447f2-f47a-48cc-89f4-1647db5a3522.png">
+
+## 시세 갱신
+* 주기적으로 시세 확인 및 가격 변동을 확인한다.
+<img width="736" alt="스크린샷 2022-05-18 오후 8 34 52" src="https://user-images.githubusercontent.com/55787969/169029680-9954dddc-a64c-4d11-840a-5375a0fd2b62.png">
+
+## 
 
 
 
