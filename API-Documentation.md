@@ -35,8 +35,6 @@
 <img width="733" alt="스크린샷 2022-05-18 오후 8 32 18" src="https://user-images.githubusercontent.com/55787969/169029232-e981e802-329b-4065-b883-3e689bd60315.png">
 
 
-***
-
 ## 주문 취소
 <img width="736" alt="스크린샷 2022-05-18 오후 8 33 25" src="https://user-images.githubusercontent.com/55787969/169029495-fe4a3126-d9a5-4852-bfa6-e1b4b5cb862c.png">
 <img width="735" alt="스크린샷 2022-05-18 오후 8 34 00" src="https://user-images.githubusercontent.com/55787969/169029502-74e447f2-f47a-48cc-89f4-1647db5a3522.png">
