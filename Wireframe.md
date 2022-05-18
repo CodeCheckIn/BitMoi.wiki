@@ -4,7 +4,7 @@ Wireframe
 
 <img width="743" alt="image" src="https://user-images.githubusercontent.com/55787969/169030944-14bc0590-0400-4b80-bf4d-facf78564bf5.png">
 
-<img width="1435" alt="image" src="https://user-images.githubusercontent.com/55787969/169030395-1143e5ca-d504-4771-b6bf-609cf0fc3497.png">
+<img width="742" alt="image" src="https://user-images.githubusercontent.com/55787969/169031076-9fa75849-d44c-4d69-8d9e-70e2066778fb.png">
 
 <img width="744" alt="image" src="https://user-images.githubusercontent.com/55787969/169030596-dfc23e96-40bc-4a8c-9074-ec3c608117b1.png">
 
