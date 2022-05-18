@@ -14,8 +14,17 @@
 <img width="739" alt="스크린샷 2022-05-18 오후 8 26 41" src="https://user-images.githubusercontent.com/55787969/169028425-cf4201ab-2b6e-49c8-8658-90fa22057edf.png">
 
 
+***
+
 ## 지갑 조회
 <img width="737" alt="스크린샷 2022-05-18 오후 8 27 02" src="https://user-images.githubusercontent.com/55787969/169028430-0a4366c0-0f6a-4ace-becc-cfe41867983e.png">
+
+## 랭킹 조회
+<img width="958" alt="image" src="https://user-images.githubusercontent.com/55787969/169041903-3c2997cc-1de2-4584-bc73-4894c32abbf1.png">
+
+
+***
+
 
 ## 매매 주문 확인
 <img width="737" alt="스크린샷 2022-05-18 오후 8 28 40" src="https://user-images.githubusercontent.com/55787969/169028714-da008d0f-110b-4cc4-915b-e81e07fad75a.png">
@@ -26,9 +35,14 @@
 <img width="733" alt="스크린샷 2022-05-18 오후 8 32 18" src="https://user-images.githubusercontent.com/55787969/169029232-e981e802-329b-4065-b883-3e689bd60315.png">
 
 
+***
+
 ## 주문 취소
 <img width="736" alt="스크린샷 2022-05-18 오후 8 33 25" src="https://user-images.githubusercontent.com/55787969/169029495-fe4a3126-d9a5-4852-bfa6-e1b4b5cb862c.png">
 <img width="735" alt="스크린샷 2022-05-18 오후 8 34 00" src="https://user-images.githubusercontent.com/55787969/169029502-74e447f2-f47a-48cc-89f4-1647db5a3522.png">
+
+
+***
 
 ## 시세 갱신
 <img width="736" alt="스크린샷 2022-05-18 오후 8 34 52" src="https://user-images.githubusercontent.com/55787969/169029680-9954dddc-a64c-4d11-840a-5375a0fd2b62.png">
