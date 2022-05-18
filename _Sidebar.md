@@ -6,7 +6,6 @@
   - [Domain](https://github.com/radic2510/Team-CodeCheckIn/wiki/Domain)
   - [DB schema](https://github.com/radic2510/Team-CodeCheckIn/wiki/DB-Schema)
   - [Wireframe](https://github.com/radic2510/Team-CodeCheckIn/wiki/Wireframe)
-  - [UI Design](https://github.com/radic2510/Team-CodeCheckIn/wiki/UI-Design)
   - [Features](https://github.com/radic2510/Team-CodeCheckIn/wiki/Features)
   - [API Documentation](https://github.com/radic2510/Team-CodeCheckIn/wiki/API-Documentation)
   - [Architecture](https://github.com/CodeCheckIn/Team-CodeCheckIn/wiki/Architecture)
