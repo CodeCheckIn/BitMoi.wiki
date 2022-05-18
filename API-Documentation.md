@@ -18,31 +18,19 @@
 <img width="737" alt="스크린샷 2022-05-18 오후 8 27 02" src="https://user-images.githubusercontent.com/55787969/169028430-0a4366c0-0f6a-4ace-becc-cfe41867983e.png">
 
 ## 매매 주문 확인
-* 전체 주문 내역을 확인한다.
 <img width="737" alt="스크린샷 2022-05-18 오후 8 28 40" src="https://user-images.githubusercontent.com/55787969/169028714-da008d0f-110b-4cc4-915b-e81e07fad75a.png">
 <img width="737" alt="스크린샷 2022-05-18 오후 8 29 08" src="https://user-images.githubusercontent.com/55787969/169028716-eec15145-3bc5-495c-ae64-64de10fc1666.png">
 
 ## 매매 주문 하기
-* 매매 주문을 한다.
 <img width="738" alt="스크린샷 2022-05-18 오후 8 30 36" src="https://user-images.githubusercontent.com/55787969/169029226-81af812e-4d56-4a64-a319-7c4ac12c8c5d.png">
 <img width="733" alt="스크린샷 2022-05-18 오후 8 32 18" src="https://user-images.githubusercontent.com/55787969/169029232-e981e802-329b-4065-b883-3e689bd60315.png">
 
 
 ## 주문 취소
-* 체결되지 않은 매매 주문건을 취소한다.
 <img width="736" alt="스크린샷 2022-05-18 오후 8 33 25" src="https://user-images.githubusercontent.com/55787969/169029495-fe4a3126-d9a5-4852-bfa6-e1b4b5cb862c.png">
 <img width="735" alt="스크린샷 2022-05-18 오후 8 34 00" src="https://user-images.githubusercontent.com/55787969/169029502-74e447f2-f47a-48cc-89f4-1647db5a3522.png">
 
 ## 시세 갱신
-* 주기적으로 시세 확인 및 가격 변동을 확인한다.
 <img width="736" alt="스크린샷 2022-05-18 오후 8 34 52" src="https://user-images.githubusercontent.com/55787969/169029680-9954dddc-a64c-4d11-840a-5375a0fd2b62.png">
-
-## 
-
-
-
-
-
-
 
 
