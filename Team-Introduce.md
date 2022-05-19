@@ -6,7 +6,7 @@
         <td align="center" width="130px" height="160px">
             <a href="https://github.com/radic2510"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/radic2510" /></a>
             <br />
-            <a href="https://github.com/radic2510">JaeYeob Kim</a>
+            <a href="https://github.com/radic2510">Jaeyeob Kim</a>
         </td>
         <td align="center" width="130px" height="160px">
             <a href="https://github.com/tak6831"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/tak6831" /></a>
@@ -34,13 +34,13 @@
          김재엽
        </td>
        <td align="center">
-         박소현
+         김경탁
        </td>
       <td align="center">
          김정욱
       </td>
       <td align="center">
-         김경탁
+         배소현
       </td>
       <td align="center">
          박현재
@@ -68,24 +68,24 @@
 ## Jeayeob
 * **Role**: Team Leader
 * **Position**: BE(Back-End)
-* **Stack**: Spring, MySQL, Kafka, AWS
+* **Stack**: Spring, MySQL, Kafka, AWS, Github Action
 
-## SoHyun
+## KyungTak
 * **Role**: Team Member
 * **Position**: BE(Back-End)
-* **Stack**: Spring, Kafka, Mysql
+* **Stack**: Spring, Kafka, MySQL
 
-## Jungwook
+## JungWook
 * **Role**: Team Member
 * **Position**: BE(Back-End)
-* **Stack**: 
+* **Stack**: Spring, MySQL, Gateway-Eureka
 
-## gomtak
+## SoHyun 
 * **Role**: Team Member
 * **Position**: BE(Back-End)
-* **Stack**: 
+* **Stack**: Spring, Kafka, MySQL
 
-## J-Bback
+## HyunJae
 * **Role**: Team Member
 * **Position**: FE(Front-End)
-* **Stack**: 
+* **Stack**: TS, JS, React, MobX, Next.js, SaSS
