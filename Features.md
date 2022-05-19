@@ -1,6 +1,8 @@
 ## Landing Page
 
 <img src="https://user-images.githubusercontent.com/55787969/169275631-3f3ee594-c2e7-4bc0-897e-ab584fe96230.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/55787969/169275631-3f3ee594-c2e7-4bc0-897e-ab584fe96230.gif" width="100%">
+
 ***
 
 ## 홈
