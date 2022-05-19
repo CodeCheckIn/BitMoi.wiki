@@ -47,4 +47,28 @@
 ## 시세 갱신
 <img width="736" alt="스크린샷 2022-05-18 오후 8 34 52" src="https://user-images.githubusercontent.com/55787969/169029680-9954dddc-a64c-4d11-840a-5375a0fd2b62.png">
 
+***
+
+## 체결 내역 리스트
+<img width="926" alt="image" src="https://user-images.githubusercontent.com/55787969/169302514-2de59aa1-85bb-4953-a9d6-cae119524596.png">
+
+***
+# Kafka
+<img width="704" alt="image" src="https://user-images.githubusercontent.com/55787969/169304021-fb55c576-db46-4f15-8a3f-4d25d76f208a.png">
+
+<img width="891" alt="image" src="https://user-images.githubusercontent.com/55787969/169303228-597bbebe-496d-4ddf-abe5-7c89ff8b841a.png">
+<img width="737" alt="image" src="https://user-images.githubusercontent.com/55787969/169303936-de1ad88b-dcac-41be-9dc1-ee832a66af88.png">
+
+<img width="873" alt="image" src="https://user-images.githubusercontent.com/55787969/169303363-304bc7a5-a992-45de-9474-7d7009fb8a51.png">
+<img width="727" alt="image" src="https://user-images.githubusercontent.com/55787969/169303820-66bb8496-2df8-47ab-8231-81890a07d04a.png">
+
+<img width="871" alt="image" src="https://user-images.githubusercontent.com/55787969/169303445-959a4f6f-f7f3-43e8-84a3-9843b55035e7.png">
+<img width="728" alt="image" src="https://user-images.githubusercontent.com/55787969/169303559-7635abf9-f47b-42b6-ae8b-3776c85948e6.png">
+
+
+
+
+
+
+
 
