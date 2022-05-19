@@ -1,48 +1,67 @@
 # 👌 `CodeCheckIn` contributors
+
+# 🧑‍💻 Contributors
 <table>
     <tr>
         <td align="center" width="130px" height="160px">
-            <a href="https://github.com/radic2510"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/u/21992918?v=4" /></a>
+            <a href="https://github.com/radic2510"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/radic2510" /></a>
             <br />
-            <a href="https://github.com/radic2510">radic2510</a>
-        </td>
-       <td align="center" width="130px" height="160px">
-            <a href="https://github.com/qpyu66"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/u/55787969?v=4" /></a>
-            <br />
-            <a href="https://github.com/qpyu66">qpyu66</a>
+            <a href="https://github.com/radic2510">JaeYeob Kim</a>
         </td>
         <td align="center" width="130px" height="160px">
-            <a href="https://github.com/kjwjw95"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/u/63347111?v=4" /></a>
+            <a href="https://github.com/tak6831"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/tak6831" /></a>
             <br />
-            <a href="https://github.com/kjwjw95">kjwjw95</a>
+            <a href="https://github.com/tak6831">KyungTak Kim</a>
         </td>
         <td align="center" width="130px" height="160px">
-            <a href="https://github.com/tak6831"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/u/32088584?v=4" /></a>
+            <a href="https://github.com/kjwjw95"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/kjwjw95" /></a>
             <br />
-            <a href="https://github.com/tak6831">tak6831</a>
+            <a href="https://github.com/kjwjw95">JungWook Kim</a>
         </td>
         <td align="center" width="130px" height="160px">
-            <a href="https://github.com/J-Bback"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/u/68371757?v=4" /></a>
+            <a href="https://github.com/qpyu66"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/qpyu66" /></a>
             <br />
-            <a href="https://github.com/J-Bback">J-Bback</a>
+            <a href="https://github.com/qpyu66">SoHyun Bae</a>
+        </td>
+        <td align="center" width="130px" height="160px">
+            <a href="https://github.com/J-Bback"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/J-Bback" /></a>
+            <br />
+            <a href="https://github.com/J-Bback">HyunJae Park</a>
         </td>
     </tr>
     <tr>
-        <td align="center">
-            <a>Jeayeob</a>
-        </td>
-        <td align="center">
-            <a>SoHyun</a>
-        </td>
-        <td align="center">
-            <a>Jungwook</a>
-        </td>
-        <td align="center">
-            <a>gomtak</a>
-        </td>
-        <td align="center">
-            <a>J-Bback</a>
-        </td>
+       <td align="center">
+         김재엽
+       </td>
+       <td align="center">
+         박소현
+       </td>
+      <td align="center">
+         김정욱
+      </td>
+      <td align="center">
+         김경탁
+      </td>
+      <td align="center">
+         박현재
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+         BackEnd
+       </td>
+      <td align="center">
+         BackEnd
+      </td>
+      <td align="center">
+         BackEnd
+      </td>
+      <td align="center">
+         BackEnd
+      </td>
+      <td align="center">
+         FrontEnd
+      </td>
     </tr>
 </table>
 
