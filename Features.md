@@ -1,7 +1,6 @@
 ## Landing Page
 
-https://user-images.githubusercontent.com/55787969/169269578-ca77631e-bdef-4d33-bbb8-c234fccc975a.mp4
-
+![home-gif](https://user-images.githubusercontent.com/55787969/169275631-3f3ee594-c2e7-4bc0-897e-ab584fe96230.gif)
 ***
 
 ## 홈
