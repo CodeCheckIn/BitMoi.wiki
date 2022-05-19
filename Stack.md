@@ -1,8 +1,10 @@
 # FrontEnd
 - HTML
+- Typescript
 - Javascript
 - SCSS
 - React
+- Next.js
 
 # BackEnd
 - Spring Webflux
