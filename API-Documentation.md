@@ -30,9 +30,11 @@
 <img width="737" alt="스크린샷 2022-05-18 오후 8 28 40" src="https://user-images.githubusercontent.com/55787969/169028714-da008d0f-110b-4cc4-915b-e81e07fad75a.png">
 <img width="737" alt="스크린샷 2022-05-18 오후 8 29 08" src="https://user-images.githubusercontent.com/55787969/169028716-eec15145-3bc5-495c-ae64-64de10fc1666.png">
 
+
 ## 매매 주문 하기
 <img width="738" alt="스크린샷 2022-05-18 오후 8 30 36" src="https://user-images.githubusercontent.com/55787969/169029226-81af812e-4d56-4a64-a319-7c4ac12c8c5d.png">
 <img width="733" alt="스크린샷 2022-05-18 오후 8 32 18" src="https://user-images.githubusercontent.com/55787969/169029232-e981e802-329b-4065-b883-3e689bd60315.png">
+<img width="933" alt="image" src="https://user-images.githubusercontent.com/55787969/169297725-88dbb411-e9bf-4bd3-ab7c-19968dbb1bfa.png">
 
 
 ## 주문 취소
