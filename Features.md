@@ -1,7 +1,7 @@
 ## Landing Page
 
 <img src="https://user-images.githubusercontent.com/55787969/169275631-3f3ee594-c2e7-4bc0-897e-ab584fe96230.gif" width="100%">
-![home5](https://user-images.githubusercontent.com/55787969/169287873-199d6481-96ed-4e5d-bb1d-3e15d3386a86.gif)
+<img src="https://user-images.githubusercontent.com/55787969/169287873-199d6481-96ed-4e5d-bb1d-3e15d3386a86.gif" width="100%">
 
 ***
 
