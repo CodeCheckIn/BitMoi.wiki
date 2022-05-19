@@ -50,82 +50,23 @@
 * **Role**: Team Leader
 * **Position**: BE(Back-End)
 * **Stack**: Java, Spring, ...
-<details>
-<summary>👩‍💻 Contribution</summary>
-
-### Common
-- GitHub README.MD 작성
-- wiki 정리
-
-### Deploy
--
-
-### Server
-- 
-
-### DB
-- 
-
-</details>
-
 
 ## SoHyun
 * **Role**: Team Member
 * **Position**: BE(Back-End)
 * **Stack**: Spring, Kafka, Mysql
 
-<details>
-<summary>👨‍💻 Contribution </summary>
-
-### Common
-- wiki 작성
-
-### Server
-- 
-
-</details>
-
 ## Jungwook
 * **Role**: Team Member
 * **Position**: BE(Back-End)
 * **Stack**: 
 
-<details>
-<summary>👩‍💻 Contribution</summary>
-
-### Common
--
-
-### Server
--
-    
-</details>
-
 ## gomtak
 * **Role**: Team Member
 * **Position**: BE(Back-End)
 * **Stack**: 
-<details>
-<summary>👨‍💻 Contribution</summary>
-
-### Common
--
-
-### Server
-
-</details>
 
 ## J-Bback
 * **Role**: Team Member
 * **Position**: FE(Front-End)
 * **Stack**: 
-<details>
-<summary>👨‍💻 Contribution</summary>
-
-### Common
--
-
-### Client
--
-
-</details>
