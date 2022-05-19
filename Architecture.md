@@ -1,3 +1,7 @@
-![msa_architecture](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F50eeda31-d007-4fe9-bcb5-4a45dee06648%2Fmsa_architecture.png?table=block&id=d10ea702-9271-49ac-b8da-6ce6c1e691c3&spaceId=f49cbcf2-ae65-4405-b9a1-b06afbcdf1e0&width=1730&userId=9a2ff310-14d3-432a-91ce-df33b3f0e65f&cache=v2)
+## MSA Architecture
+![msa_architecture](https://user-images.githubusercontent.com/21992918/169283258-9b5f1c9d-e4fb-4747-816d-8249dd66d35f.png)
 
-![aws_architecture](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6c7bd9fb-a710-4625-be00-313668a25d52%2FUntitled.png?table=block&id=120191a4-6bce-4649-8eb8-e9e5f749d2b6&spaceId=f49cbcf2-ae65-4405-b9a1-b06afbcdf1e0&width=1730&userId=9a2ff310-14d3-432a-91ce-df33b3f0e65f&cache=v2)
+
+## System Architecture
+![systemArchitecture](https://user-images.githubusercontent.com/21992918/169283421-5c615130-1168-441e-b9b3-313499da4e4a.png)
+
