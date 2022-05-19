@@ -49,7 +49,7 @@
 ## Jeayeob
 * **Role**: Team Leader
 * **Position**: BE(Back-End)
-* **Stack**: Java, Spring, ...
+* **Stack**: Spring, MySQL, Kafka, AWS
 
 ## SoHyun
 * **Role**: Team Member
