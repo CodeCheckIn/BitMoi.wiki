@@ -1,5 +1,5 @@
 ## CI/CD
-![cicd](https://user-images.githubusercontent.com/21992918/169284178-dfcb6754-9804-4e2a-bf93-eb3f9b624efe.png)
+![image](https://user-images.githubusercontent.com/21992918/169525854-19ab552f-bbe0-43f9-a3c1-8ca757eb102d.png)
 
 
 1. Github Repository에 push 시 자동으로 Github Actions 실행
