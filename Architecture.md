@@ -4,6 +4,5 @@
 
 
 ## System Architecture
-
-![systemArchitecture](https://user-images.githubusercontent.com/21992918/169283758-17f6d8b5-4ab5-4a87-9ef6-a76ad0d84f8b.png)
+![systemArchitecture](https://user-images.githubusercontent.com/21992918/169828167-b09d7ee2-857d-43f0-88d6-0d123021c5d6.png)
 
