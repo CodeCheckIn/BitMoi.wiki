@@ -14,3 +14,5 @@
 - Record
   - [Conference](https://github.com/CodeCheckIn/Team-CodeCheckIn/wiki/Conference)
   - [Retrospect](https://github.com/CodeCheckIn/Team-CodeCheckIn/wiki/Retrospect)
+- FeedBack
+  - [FeedBack](https://github.com/CodeCheckIn/BitMoi/wiki/Feedback)
